@@ -28,4 +28,4 @@ The more disciples a god has, the more powerful they are.  As a minor deity, you
 
 Each player starts with 5 discliples in play.  Those are 0 cost, chosen from their deck.
 
-If damage is unblocked, opponent determines where damage is allocated.  If at end of turn, player controls no disciples they lose.
+If damage is unblocked, opponent determines where damage is allocated.  If at end of turn a player controls no disciples they lose.
