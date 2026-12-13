@@ -20,6 +20,7 @@ The more disciples a god has, the more powerful they are.  As a minor deity, you
   * Belief
   * Creature
     * Disciple
+    * Incarnation
   * Relic
 * Event
   * Miracle
