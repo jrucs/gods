@@ -1,0 +1,20 @@
+card:
+  name: Unitarian
+  type: Disciple
+  cost: 0
+  combat: 0/1
+  text:
+    - Tap to produce a P.
+    - It is courage the world needs, not infallibility. - Wilfred Grenfell
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right followd by a dash and the combat.
+    - The background of the card should be white.
+    - The image should be of a female Unitarian minister with a colorful scarf.
+    - The image and card in general should look hand painted in the style of the English painter Joseph Mallord William Turner.

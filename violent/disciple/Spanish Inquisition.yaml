@@ -1,0 +1,21 @@
+card:
+  name: Spanish Inquisition
+  type: Disciple
+  cost: VV
+  combat: 0/1
+  text:
+    - Tap to produce a V.
+    - Tap to destroy a mystic creature.
+    - Nobody expects the Spanish Inquisition! -Monty Python
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right followd by a dash and the combat.
+    - The background of the card should be red and black.
+    - The image should be of a group of Spanish Inquisition inquisitors in red robes and pointed hats, holding torches and looking menacing.
+    - The image and card in general should be in the style of the comic Sin City.  Use the refence card as a guide.

@@ -1,0 +1,20 @@
+card:
+  name: Abaddon
+  type: Disciple
+  cost: VV4
+  combat: 6/4
+  text:
+    - Tap to produce a V.
+    - And they had a king over them, which is the angel of the bottomless pit, whose name in the Hebrew tongue is Abaddon. -Revelation 9:11
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right followd by a dash and the combat.
+    - The background of the card should be red and black.
+    - The image should be of Abaddon, the angel of the bottomless pit, depicted as a dark, menacing figure with wings, surrounded by flames and darkness.
+    - The image and card in general should be in the style of the comic Sin City.

@@ -1,0 +1,21 @@
+card:
+  name: Candice Owens
+  type: Disciple
+  cost: VV
+  combat: 0/1
+  text:
+    - Tap to produce a V.
+    - Tap to do 2 damange to a target and 1 to you.
+    - Brigitte Macron has a penis. I really want you to know that.  -Candice Owens
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right followd by a dash and the combat.
+    - The background of the card should be red and black.
+    - The image should be of Candace Owens on a news talk show.
+    - The image and card in general should be in the style of the comic Sin City.

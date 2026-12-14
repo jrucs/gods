@@ -1,0 +1,21 @@
+card:
+  name: Ayatollah Khomeini
+  type: Disciple
+  cost: VV1
+  combat: 0/2
+  text:
+    - Tap to produce a V.
+    - Violent disciples gain +1/+1
+    - When anyone studies a little or pays a little attention to the rules of Islamic government, Islamic politics, Islamic society and Islamic economy he will realize that Islam is a very political religion. Anyone who will say that religion is separate from politics is a fool; he does not know Islam or politics. -Ayatollah Khomeini
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right followd by a dash and the combat.
+    - The background of the card should be red and black.
+    - The image should be of Ayatollah Khomeini.
+    - The image and card in general should be in the style of the comic Sin City.
