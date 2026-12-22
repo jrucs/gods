@@ -2,6 +2,12 @@
 
 The more disciples a god has, the more powerful they are.  As a minor deity, your goal is to create a religion that subsumes all others, either by killing the nonbelievers or converting them to yours, the true religion.
 
+## Format
+
+* **150 unique cards** split into **three 50-card decks** (Peaceful, Violent, Mystic)
+* **10-card starting hand**
+* **5 starting 0-cost disciples** in play, chosen from your deck
+
 ## Elements
 
 * **Peaceful**
