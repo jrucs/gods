@@ -5,7 +5,7 @@ card:
   text:
     - Destroy a creature.
     - Our good God is working of miracles. Five witches were lately executed, impudently demanding of God a miraculous vindication of their innocency. -Cotton Mather, 1692
-    prompt:
+  prompt:
     - Use a 9:16 aspect ratio for the output image
     - The card should have a black border.
     - The card should fill the remainder of the space.

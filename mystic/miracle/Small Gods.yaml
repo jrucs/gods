@@ -5,7 +5,7 @@ card:
   text:
     - Each player picks a single disciple.  All other disciples are destroyed.
     - The trouble with being a god is that you’ve got no one to pray to. -Terry Pratchett, Small Gods
-    prompt:
+  prompt:
     - Use a 9:16 aspect ratio for the output image
     - The card should have a black border.
     - The card should fill the remainder of the space.

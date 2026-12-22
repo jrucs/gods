@@ -5,7 +5,7 @@ card:
   text:
     - Tap to produce MMMM.
     - Standing Stones, called by the inhabitants of Orkney the Temple of the Moon; they are formed into a semicircle. –Reverend George Low
-    prompt:
+  prompt:
     - Use a 9:16 aspect ratio for the output image
     - The card should have a black border.
     - The card should fill the remainder of the space.

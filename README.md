@@ -5,13 +5,13 @@ The more disciples a god has, the more powerful they are.  As a minor deity, you
 ## Elements
 
 * **Peaceful**
-  * **Philosphy** - Make and convert discliples.  Kill indirectly.
+  * **Philosophy** - Make and convert disciples.  Kill indirectly.
   * **Power** - Defense
 * **Violent**
-  * **Philosphy** - Kill disciples directly
+  * **Philosophy** - Kill disciples directly
   * **Power** - Offense, destroy
 * **Mystic**
-  * **Philosphy** - Opponents disciples continue to exist but are no longer disclipes.  Anti fundamentalist.
+  * **Philosophy** - Opponents disciples continue to exist but are no longer disciples.  Anti fundamentalist.
   * **Power** - Draw
 
 ## Card Types
@@ -27,6 +27,6 @@ The more disciples a god has, the more powerful they are.  As a minor deity, you
 
 ## Special Rules
 
-Each player starts with 5 discliples in play.  Those are 0 cost, chosen from their deck.
+Each player starts with 5 disciples in play.  Those are 0 cost, chosen from their deck.
 
 If damage is unblocked, opponent determines where damage is allocated.  If at end of turn a player controls no disciples they lose.

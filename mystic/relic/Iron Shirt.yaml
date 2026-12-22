@@ -5,7 +5,7 @@ card:
   text:
     - Creature gains +1/+2
     - I'm gonna put on a iron shirt and chase Satan out of Earth. -Max Romeo
-    prompt:
+  prompt:
     - Use a 9:16 aspect ratio for the output image
     - The card should have a black border.
     - The card should fill the remainder of the space.

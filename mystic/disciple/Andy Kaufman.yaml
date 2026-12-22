@@ -7,7 +7,7 @@ card:
     - Tap to produce M.
     - Tap to reduce damage dealt by a creature this turn to 0.
     - As they say in my country, the only thing that separates us from the animals is mindless superstition and pointless ritual. -Andy Kaufman
-   prompt:
+  prompt:
     - Use a 9:16 aspect ratio for the output image
     - The card should have a black border.
     - The card should fill the remainder of the space.
