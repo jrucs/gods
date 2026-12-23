@@ -2,11 +2,11 @@ card:
   name: Jerry Garcia
   type: Disciple
   cost: MM2
-  combat: 0/2
+  combat: 0/3
   text:
     - Tap to produce M.
-    - Tap to draw a card.
-    - Turn on, tune in, drop out. -Timothy Leary
+    - Tap and M to untap another target Mystic disciple and draw a card.
+    - Constantly choosing the lesser of two evils is still choosing evil. -Jerry Garcia
   prompt:
     - Use a 9:16 aspect ratio for the output image
     - The card should have a black border.
@@ -17,5 +17,5 @@ card:
     - The cost goes in the lower left.
     - The type goes in the bottom right followed by a dash and the combat.
     - The background of the card should be blue and green.
-    - The image should be of Timothy Leary.
-    - The image and card in general should be in the style of Grateful Dead album covers, with vibrant colors and a whimsical, psychedelic feel. Use the refence card as a guide.
+    - The image should be of Jerry Garcia playing a custom electric guitar surrounded by swirling psychedelic roses, dancing bears, and cosmic starlight.
+    - The image and card in general should be in the style of Grateful Dead album covers, with vibrant colors and a whimsical, psychedelic feel. Use the reference card as a guide.

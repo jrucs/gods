@@ -1,6 +1,21 @@
 card:
   name: Ray Kurzweil
   type: Disciple
-  cost: VV1
+  cost: MM1
+  combat: 1/3
   text:
-    - The age of spiritual machines....
+    - Tap to produce M.
+    - Whenever you play a Relic, draw a card.
+    - The Singularity will allow us to transcend these limitations of our biological bodies and brains. -Ray Kurzweil
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right followed by a dash and the combat.
+    - The background of the card should be blue and green.
+    - The image should be of Ray Kurzweil surrounded by glowing luminous neural circuits, floating vitamin capsules, and an ascending fractal spiral into a cosmic galaxy.
+    - The image and card in general should be in the style of Grateful Dead album covers, with vibrant colors and a whimsical, psychedelic feel. Use the reference card as a guide.

@@ -4,7 +4,7 @@ card:
   cost: 0
   combat: 1/1
   text:
-    - Tap to prduce an M.
+    - Tap to produce an M.
     - Cats are cryptic, and close to strange things which men cannot see. -H.P. Lovecraft
   prompt:
     - Use a 9:16 aspect ratio for the output image

@@ -1,7 +1,7 @@
 card:
   name: Andy Kaufman
   type: Disciple
-  cost: VV1
+  cost: MM1
   combat: 0/4
   text:
     - Tap to produce M.

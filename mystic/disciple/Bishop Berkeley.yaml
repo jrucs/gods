@@ -1,7 +1,7 @@
 card:
   name: Bishop Berkeley
   type: Disciple
-  cost: VV2
+  cost: MM2
   combat: 0/4
   text:
     - Tap to produce M.

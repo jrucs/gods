@@ -1,7 +1,7 @@
 card:
   name: Bob Marley
   type: Disciple
-  cost: VV1
+  cost: MM1
   combat: 0/2
   text:
     - Tap to produce M.

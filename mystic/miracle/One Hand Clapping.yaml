@@ -1,7 +1,7 @@
 card:
   name: Two Hands Clapping
   type: Miracle
-  cost: VV1
+  cost: MM1
   text:
     - Place a card from your discard into play.
     - What is the sound of one hand clapping?
