@@ -22,14 +22,13 @@ The more disciples a god has, the more powerful they are.  As a minor deity, you
 
 ## Card Types
 
-* Object
-  * Belief — Persistent doctrines and worldviews with continuous or triggered effects
-  * Creature
-    * Disciple
-    * Incarnation
-  * Relic
-* Event
-  * Miracle
+* **Object**
+  * **Belief** — Persistent doctrines and worldviews with continuous or triggered effects
+  * **Disciple**
+  * **Incarnation**
+  * **Relic**
+* **Event**
+  * **Miracle**
 
 ## Special Rules
 
