@@ -1,7 +1,7 @@
 card:
   name: Pacifism
   type: Belief
-  cost: ☀☀2
+  cost: ⚜⚜2
   text:
     - Creatures with attack 3 or greater cannot attack.
     - They shall beat their swords into plowshares, and their spears into pruning hooks. -Isaiah 2:4

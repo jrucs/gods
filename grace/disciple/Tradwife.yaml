@@ -1,11 +1,11 @@
 card:
   name: Tradwife
   type: Disciple
-  cost: ☀☀2
+  cost: ⚜⚜2
   combat: 0/3
   text:
-    - Tap to produce ☀.
-    - Tap and ☀☀2 to make a copy of Tradwife.
+    - Tap to produce ⚜.
+    - Tap and ⚜⚜2 to make a copy of Tradwife.
     - Your life is a gift from your ancestors to your descendants. -Anonymous
   prompt:
     - Use a 9:16 aspect ratio for the output image

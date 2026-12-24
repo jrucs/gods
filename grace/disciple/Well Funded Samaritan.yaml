@@ -1,10 +1,10 @@
 card:
   name: Well Funded Samaritan
   type: Disciple
-  cost: ☀☀
+  cost: ⚜⚜
   combat: 2/2
   text:
-    - Tap to produce ☀.
+    - Tap to produce ⚜.
     - Tap to reduce damage dealth to a creature by the attack of Well Funded Samaritan.
     - No one would remember the Good Samaritan if he'd only had good intentions. He had money as well. -Margaret Thatcher
   prompt:

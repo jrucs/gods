@@ -4,7 +4,7 @@ card:
   cost: 0
   combat: 0/1
   text:
-    - Tap to produce ☀.
+    - Tap to produce ⚜.
     - It is courage the world needs, not infallibility. - Wilfred Grenfell
   prompt:
     - Use a 9:16 aspect ratio for the output image

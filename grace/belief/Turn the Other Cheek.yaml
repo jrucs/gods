@@ -1,7 +1,7 @@
 card:
   name: Turn the Other Cheek
   type: Belief
-  cost: ☀☀
+  cost: ⚜⚜
   text:
     - Your disciples gain +0/+2.
     - Whenever a disciple you control survives combat damage, tap the attacking creature; it does not untap on its controller's next turn.

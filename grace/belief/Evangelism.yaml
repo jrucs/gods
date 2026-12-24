@@ -1,7 +1,7 @@
 card:
   name: Evangelism
   type: Belief
-  cost: ☀☀☀
+  cost: ⚜⚜⚜
   text:
     - At the start of your turn, if you control more disciples than an opponent, gain control of target 0-cost disciple they control.
     - Go therefore and make disciples of all nations. -Matthew 28:19

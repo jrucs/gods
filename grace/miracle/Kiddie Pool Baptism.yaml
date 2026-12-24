@@ -1,9 +1,9 @@
 card:
   name: Kiddie Pool Baptism
   type: Miracle
-  cost: ☀☀1
+  cost: ⚜⚜1
   text:
-    - Create two 0/1 Grace Convert disciple tokens that tap to produce ☀.
+    - Create two 0/1 Grace Convert disciple tokens that tap to produce ⚜.
     - Where two or three are gathered in a backyard plastic pool, there am I. -Suburban Gospel
   prompt:
     - Use a 9:16 aspect ratio for the output image

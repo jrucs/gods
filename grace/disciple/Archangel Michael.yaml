@@ -1,10 +1,10 @@
 card:
   name: Archangel Michael
   type: Disciple
-  cost: ☀☀4
+  cost: ⚜⚜4
   combat: 6/5
   text:
-    - Tap to produce ☀.
+    - Tap to produce ⚜.
     - Flying. Does not tap when attacking.
     - And there was war in heaven; Michael and his angels fought against the dragon. -Revelation 12:7
   prompt:

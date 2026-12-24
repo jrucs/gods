@@ -1,9 +1,9 @@
 card:
   name: Golden Tablets
   type: Relic
-  cost: ☀☀1
+  cost: ⚜⚜1
   text:
-    - Tap and ☀ to look at the top 3 cards of your deck. Put one into your hand and the rest on the bottom of your deck.
+    - Tap and ⚜ to look at the top 3 cards of your deck. Put one into your hand and the rest on the bottom of your deck.
     - And it came to pass that the plates had the appearance of gold. -Joseph Smith
   prompt:
     - Use a 9:16 aspect ratio for the output image

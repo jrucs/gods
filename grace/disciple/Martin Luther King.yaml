@@ -4,7 +4,7 @@ card:
   cost: 0
   combat: 0/2
   text:
-    - Tap to produce ☀.
+    - Tap to produce ⚜.
     - Your Grace disciples gain +0/+1 while blocking.
     - Injustice anywhere is a threat to justice everywhere. -Martin Luther King Jr.
   prompt:

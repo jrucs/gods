@@ -4,8 +4,8 @@ card:
   cost: 0
   combat: 0/1
   text:
-    - Tap to produce ☀.
-    - Tap and ☀ to prevent all damage to target creature this turn.
+    - Tap to produce ⚜.
+    - Tap and ⚜ to prevent all damage to target creature this turn.
     - Divine Love always has met and always will meet every human need. -Mary Baker Eddy
   prompt:
     - Use a 9:16 aspect ratio for the output image

@@ -1,9 +1,9 @@
 card:
   name: Megachurch
   type: Relic
-  cost: ☀☀☀
+  cost: ⚜⚜⚜
   text:
-    - Tap to produce ☀ for every two disciples you control.
+    - Tap to produce ⚜ for every two disciples you control.
     - Tax-exempt, air-conditioned, and featuring a full-service coffee bar in the lobby. -Modern Architecture Digest
   prompt:
     - Use a 9:16 aspect ratio for the output image

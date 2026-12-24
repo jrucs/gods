@@ -1,10 +1,10 @@
 card:
   name: Archangel Gabriel
   type: Disciple
-  cost: ☀☀3
+  cost: ⚜⚜3
   combat: 4/4
   text:
-    - Tap to produce ☀.
+    - Tap to produce ⚜.
     - Flying. When Archangel Gabriel enters play, return target Miracle from your discard pile to your hand.
     - I am Gabriel, who stands in the presence of God; and I was sent to speak to you and bring you this good news. -Luke 1:19
   prompt:

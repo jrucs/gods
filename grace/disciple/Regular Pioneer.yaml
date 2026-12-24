@@ -1,11 +1,11 @@
 card:
   name: Regular Pioneer
   type: Disciple
-  cost: ☀☀2
+  cost: ⚜⚜2
   combat: 1/2
   text:
-    - Tap to produce ☀.
-    - Tap and ☀☀2 to gain control of target 0-cost disciple.
+    - Tap to produce ⚜.
+    - Tap and ⚜⚜2 to gain control of target 0-cost disciple.
     - Good morning, do you have a moment to talk about the Watchtower? -Doorstep Proverb
   prompt:
     - Use a 9:16 aspect ratio for the output image

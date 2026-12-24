@@ -4,7 +4,7 @@ card:
   cost: 0
   combat: 0/2
   text:
-    - Tap to produce ☀.
+    - Tap to produce ⚜.
     - Our idea of God tells us more about ourselves than about Him. - Thomas Merton
   prompt:
     - Use a 9:16 aspect ratio for the output image

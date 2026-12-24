@@ -1,7 +1,7 @@
 card:
   name: Lion of Judah
   type: Incarnation
-  cost: ☀☀☀☀
+  cost: ⚜⚜⚜⚜
   combat: X/X
   text:
     - X is equal to the number of disciples you control.

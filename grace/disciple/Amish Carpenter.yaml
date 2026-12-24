@@ -4,8 +4,8 @@ card:
   cost: 0
   combat: 0/2
   text:
-    - Tap to produce ☀.
-    - Tap and ☀ to give target Relic or Disciple +0/+2 until end of turn.
+    - Tap to produce ⚜.
+    - Tap and ⚜ to give target Relic or Disciple +0/+2 until end of turn.
     - Many hands make light work. -Amish Proverb
   prompt:
     - Use a 9:16 aspect ratio for the output image

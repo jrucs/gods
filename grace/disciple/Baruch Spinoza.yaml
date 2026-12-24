@@ -4,7 +4,7 @@ card:
   cost: 0
   combat: 0/2
   text:
-    - Tap to produce ☀.
+    - Tap to produce ⚜.
     - Whatsoever is, is in God, and without God nothing can be, or be conceived. -Baruch Spinoza
   prompt:
     - Use a 9:16 aspect ratio for the output image

@@ -1,10 +1,10 @@
 card:
   name: Saint Sebastian
   type: Disciple
-  cost: ☀☀2
+  cost: ⚜⚜2
   combat: 0/5
   text:
-    - Tap to produce ☀.
+    - Tap to produce ⚜.
     - Saint Sebastian can block any number of creatures.
     - Shoot all the arrows you like; faith does not bleed out so easily. -Martyr's Legend
   prompt:

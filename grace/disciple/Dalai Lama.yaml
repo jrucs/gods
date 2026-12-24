@@ -1,10 +1,10 @@
 card:
   name: Dalai Lama
   type: Disciple
-  cost: ☀☀1
+  cost: ⚜⚜1
   combat: 0/4
   text:
-    - Tap to produce ☀.
+    - Tap to produce ⚜.
     - Opponents' creatures cannot attack you unless their controller pays 1 for each attacking creature.
     - My religion is very simple. My religion is kindness. -Dalai Lama
   prompt:

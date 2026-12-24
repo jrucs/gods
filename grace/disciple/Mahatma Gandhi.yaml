@@ -4,7 +4,7 @@ card:
   cost: 0
   combat: 0/2
   text:
-    - Tap to produce ☀.
+    - Tap to produce ⚜.
     - Tap to prevent all combat damage dealt by target attacking creature this turn.
     - In a gentle way, you can shake the world. -Mahatma Gandhi
   prompt:

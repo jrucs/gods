@@ -4,7 +4,7 @@ card:
   cost: 0
   combat: 0/2
   text:
-    - Tap to produce ☀.
+    - Tap to produce ⚜.
     - To one who has faith, no explanation is necessary. To one without faith, no explanation is possible. -Thomas Aquinas
   prompt:
     - Use a 9:16 aspect ratio for the output image

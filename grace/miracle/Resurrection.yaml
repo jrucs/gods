@@ -1,7 +1,7 @@
 card:
   name: Resurrection
   type: Miracle
-  cost: ☀☀2
+  cost: ⚜⚜2
   text:
     - Return target creature from your discard pile to play.
     - I am the resurrection and the life. Whoever believes in me, though he die, yet shall he live. -John 11:25

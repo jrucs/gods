@@ -10,7 +10,7 @@ The more disciples a god has, the more powerful they are.  As a minor deity, you
 
 ## Elements
 
-* **Grace** (`☀`)
+* **Grace** (`⚜`)
   * **Philosophy** - Make and convert disciples.  Kill indirectly.
   * **Power** - Defense, conversion, resilience
 * **Wrath** (`⚔`)

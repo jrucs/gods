@@ -1,10 +1,10 @@
 card:
   name: Joel Osteen
   type: Disciple
-  cost: ☀☀1
+  cost: ⚜⚜1
   combat: 0/3
   text:
-    - Tap to produce ☀☀.
+    - Tap to produce ⚜⚜.
     - You cannot cast Joel Osteen unless you control at least 4 disciples.
     - You were born to win. You were born for greatness. -Joel Osteen
   prompt:

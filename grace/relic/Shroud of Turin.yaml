@@ -1,7 +1,7 @@
 card:
   name: Shroud of Turin
   type: Relic
-  cost: ☀☀1
+  cost: ⚜⚜1
   text:
     - Equipped disciple gains +0/+3. If it would be destroyed, return it to your hand instead and destroy Shroud of Turin.
     - Whether relic or medieval masterpiece, millions still see a face in the linen. -Art Historian's Note

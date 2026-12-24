@@ -1,9 +1,9 @@
 card:
   name: Notre Dame
   type: Relic
-  cost: ☀☀☀
+  cost: ⚜⚜⚜
   text:
-    - Tap to produce ☀☀☀.
+    - Tap to produce ⚜⚜⚜.
     - Your Grace disciples gain +0/+1.
     - Great edifices, like great mountains, are the work of centuries. -Victor Hugo
   prompt:

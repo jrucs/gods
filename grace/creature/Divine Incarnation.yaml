@@ -1,7 +1,7 @@
 card:
   name: Divine Incarnation
   type: Incarnation
-  cost: ☀☀☀☀
+  cost: ⚜⚜⚜⚜
   combat: X/Y
   text:
     - X is equal to the sum of the attack of your disciples. Y is equal to the sum of the defense of your disciples.

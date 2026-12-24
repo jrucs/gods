@@ -1,7 +1,7 @@
 card:
   name: Smite
   type: Miracle
-  cost: ☀☀☀
+  cost: ⚜⚜⚜
   text:
     - Destroy target creature that dealt damage this turn.
     - Vengeance is mine; I will repay, saith the Lord. -Romans 12:19

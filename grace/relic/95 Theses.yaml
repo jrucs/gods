@@ -1,9 +1,9 @@
 card:
   name: 95 Theses
   type: Relic
-  cost: ☀☀
+  cost: ⚜⚜
   text:
-    - Tap and ☀☀ to destroy target Belief.
+    - Tap and ⚜⚜ to destroy target Belief.
     - Here I stand, I can do no other. -Martin Luther
   prompt:
     - Use a 9:16 aspect ratio for the output image

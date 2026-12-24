@@ -1,11 +1,11 @@
 card:
   name: Sinead O'Connor
   type: Disciple
-  cost: ☀☀2
+  cost: ⚜⚜2
   combat: 2/2
   text:
-    - Tap to produce ☀.
-    - Tap and ☀☀ to destroy target Relic or Belief.
+    - Tap to produce ⚜.
+    - Tap and ⚜⚜ to destroy target Relic or Belief.
     - Fight the real enemy. -Sinead O'Connor
   prompt:
     - Use a 9:16 aspect ratio for the output image

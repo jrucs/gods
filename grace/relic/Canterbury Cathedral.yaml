@@ -1,9 +1,9 @@
 card:
   name: Canterbury Cathedral
   type: Relic
-  cost: ☀☀
+  cost: ⚜⚜
   text:
-    - Tap to produce ☀☀.
+    - Tap to produce ⚜⚜.
     - When April with his showers sweet hath pierced the drought of March to the root, then long folk to go on pilgrimages. -Geoffrey Chaucer
   prompt:
     - Use a 9:16 aspect ratio for the output image
