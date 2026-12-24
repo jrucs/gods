@@ -4,21 +4,21 @@ The more disciples a god has, the more powerful they are.  As a minor deity, you
 
 ## Format
 
-* **150 unique cards** split into **three 50-card decks** (Peaceful, Violent, Mystic)
+* **150 unique cards** split into **three 50-card decks** (Grace, Wrath, Gnosis)
 * **10-card starting hand**
 * **5 starting 0-cost disciples** in play, chosen from your deck
 
 ## Elements
 
-* **Peaceful**
+* **Grace** (`☀`)
   * **Philosophy** - Make and convert disciples.  Kill indirectly.
-  * **Power** - Defense
-* **Violent**
-  * **Philosophy** - Kill disciples directly
-  * **Power** - Offense, destroy
-* **Mystic**
-  * **Philosophy** - Opponents disciples continue to exist but are no longer disciples.  Anti fundamentalist.
-  * **Power** - Draw
+  * **Power** - Defense, conversion, resilience
+* **Wrath** (`⚔`)
+  * **Philosophy** - Kill disciples directly.
+  * **Power** - Offense, destruction, sacrifice
+* **Gnosis** (`✦`)
+  * **Philosophy** - Opponents' disciples continue to exist but are no longer disciples.  Anti-fundamentalist.
+  * **Power** - Draw, perspective shifts, weird rules-bending
 
 ## Card Types
 
