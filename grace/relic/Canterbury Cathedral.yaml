@@ -1,0 +1,19 @@
+card:
+  name: Canterbury Cathedral
+  type: Relic
+  cost: ☀☀
+  text:
+    - Tap to produce ☀☀.
+    - When April with his showers sweet hath pierced the drought of March to the root, then long folk to go on pilgrimages. -Geoffrey Chaucer
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be white.
+    - The image should be of Canterbury Cathedral rising through soft golden English morning mist as pilgrims walk along a sunlit stone road.
+    - The image and card in general should look hand painted in the style of the English painter Joseph Mallord William Turner. Use the example for guidance.

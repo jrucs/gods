@@ -1,0 +1,19 @@
+card:
+  name: Samsara
+  type: Belief
+  cost: ✦✦✦
+  text:
+    - Whenever a disciple is destroyed, return it to its owner's hand instead of the discard pile.
+    - Death is not extinguishing the light; it is only putting out the lamp because the dawn has come. -Rabindranath Tagore
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be blue and green.
+    - The image should be of a luminous spinning Wheel of Life floating in a psychedelic lotus pond, with spirits transforming into butterflies and blooming flowers.
+    - The image and card in general should be in the style of Grateful Dead album covers, with vibrant colors and a whimsical, psychedelic feel. Use the reference card as a guide.

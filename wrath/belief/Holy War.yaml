@@ -1,0 +1,20 @@
+card:
+  name: Holy War
+  type: Belief
+  cost: ⚔⚔
+  text:
+    - Your Wrath disciples gain +1/+0 and must attack each turn if able.
+    - Whenever an opponent's disciple is destroyed in combat, produce ⚔⚔.
+    - Kill them all; God will know His own. -Arnaud Amalric, 1209
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be red and black.
+    - The image should be of silhouetted zealots marching beneath tattered crimson banners across a burning city street in stark rain.
+    - The image and card in general should be in the style of the comic Sin City. Use the reference card as a guide.

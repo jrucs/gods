@@ -1,0 +1,19 @@
+card:
+  name: Holy Hand Grenade
+  type: Relic
+  cost: ⚔1
+  text:
+    - Tap and destroy Holy Hand Grenade to deal 3 damage to target creature.
+    - First shalt thou take out the Holy Pin. Then shalt thou count to three, no more, no less. -Book of Armaments, Chapter 2
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be red and black.
+    - The image should be of an ornate gilded orb topped with a jeweled cross resting on a stark black stone pedestal glowing with bright crimson sparks as its pin is pulled.
+    - The image and card in general should be in the style of the comic Sin City. Use the reference card as a guide.

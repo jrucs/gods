@@ -1,0 +1,19 @@
+card:
+  name: Deathbed Conversion
+  type: Miracle
+  cost: ☀☀2
+  text:
+    - Play only as an opponent's disciple is moved to the discard pile. Place that disciple into play under your control instead.
+    - Robert Ross knelt by the bedside, assisting me as best he could while I administered conditional baptism, and afterwards answering the responses while I gave Extreme Unction to the prostrate man and recited the prayers for the dying. -Father Cuthbert Dunne
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be white.
+    - The image should be of a quiet candlelit bedchamber bathed in warm golden light breaking through a tall window as a priest anoints a serene dying figure.
+    - The image and card in general should look hand painted in the style of the English painter Joseph Mallord William Turner. Use the example for guidance.

@@ -1,0 +1,21 @@
+card:
+  name: Joel Osteen
+  type: Disciple
+  cost: ☀☀1
+  combat: 0/3
+  text:
+    - Tap to produce ☀☀.
+    - You cannot cast Joel Osteen unless you control at least 4 disciples.
+    - You were born to win. You were born for greatness. -Joel Osteen
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right followed by a dash and the combat.
+    - The background of the card should be white.
+    - The image should be of Joel Osteen in a tailored suit with a dazzling smile standing on a sunlit arena stage beneath a glowing golden globe.
+    - The image and card in general should look hand painted in the style of the English painter Joseph Mallord William Turner. Use the example for guidance.

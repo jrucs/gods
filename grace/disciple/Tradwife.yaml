@@ -1,0 +1,21 @@
+card:
+  name: Tradwife
+  type: Disciple
+  cost: ☀☀2
+  combat: 0/3
+  text:
+    - Tap to produce ☀.
+    - Tap and ☀☀2 to make a copy of Tradwife.
+    - Your life is a gift from your ancestors to your descendants. -Anonymous
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right followd by a dash and the combat.
+    - The background of the card should be white.
+    - The image should be of a blond woman in traditional 1950s housewife attire, standing in a well-kept kitchen, baking bread.
+    - The image and card in general should look hand painted in the style of the English painter Joseph Mallord William Turner.  Use the example for guidance.

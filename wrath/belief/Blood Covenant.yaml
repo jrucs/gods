@@ -1,0 +1,19 @@
+card:
+  name: Blood Covenant
+  type: Belief
+  cost: ⚔⚔
+  text:
+    - At the start of your combat phase, you may destroy a disciple you control. If you do, all your other disciples gain +2/+0 until end of turn.
+    - Without the shedding of blood there is no forgiveness. -Hebrews 9:22
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be red and black.
+    - The image should be of a stark stone altar in deep shadow with a single crimson ribbon of blood flowing down its steps into the rain.
+    - The image and card in general should be in the style of the comic Sin City. Use the reference card as a guide.

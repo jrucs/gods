@@ -1,0 +1,19 @@
+card:
+  name: Mountain Meadows Massacre
+  type: miracle
+  cost: ⚔⚔⚔⚔⚔
+  text:
+    - Destroy three disciples with defense totalling less than 5.
+    - The Mountain Meadows Massacre was a series of attacks during the Utah War that resulted in the mass murder of at least 120 members of the Baker–Fancher wagon train. -Wikipedia
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be red and black.
+    - The image should be of the Mountain Meadows Massacre, depicting a violent and chaotic scene with settlers and Native Americans in conflict.
+    - The image and card in general should be in the style of the comic Sin City.  Use the refence card as a guide.

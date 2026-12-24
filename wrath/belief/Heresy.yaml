@@ -1,0 +1,19 @@
+card:
+  name: Heresy
+  type: Belief
+  cost: ⚔⚔
+  text:
+    - Whenever an opponent draws a card outside their Draw phase, deal 1 damage to a disciple they control.
+    - The only heresy is to question the doctrine. -Inquisitor's Maxim
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be red and black.
+    - The image should be of forbidden books burning in a stark black alley with crimson sparks rising toward a shadowed iron gavel.
+    - The image and card in general should be in the style of the comic Sin City. Use the reference card as a guide.

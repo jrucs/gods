@@ -1,0 +1,20 @@
+card:
+  name: Notre Dame
+  type: Relic
+  cost: ☀☀☀
+  text:
+    - Tap to produce ☀☀☀.
+    - Your Grace disciples gain +0/+1.
+    - Great edifices, like great mountains, are the work of centuries. -Victor Hugo
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be white.
+    - The image should be of Notre Dame Cathedral reflected in the golden shimmering waters of the Seine at sunset under luminous painted clouds.
+    - The image and card in general should look hand painted in the style of the English painter Joseph Mallord William Turner. Use the example for guidance.

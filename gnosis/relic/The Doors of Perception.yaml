@@ -1,0 +1,19 @@
+card:
+  name: The Doors of Perception
+  type: Relic
+  cost: ✦✦1
+  text:
+    - Tap and ✦ to cause target disciple to lose all abilities until end of turn.
+    - If the doors of perception were cleansed every thing would appear to man as it is, Infinite. -William Blake
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be blue and green.
+    - The image should be of ornate freestanding wooden doors standing open in a flowering meadow revealing an infinite swirling kaleidoscope cosmos beyond.
+    - The image and card in general should be in the style of Grateful Dead album covers, with vibrant colors and a whimsical, psychedelic feel. Use the reference card as a guide.

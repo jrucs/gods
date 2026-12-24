@@ -1,0 +1,20 @@
+card:
+  name: John Donne
+  type: Disciple
+  cost: 0
+  combat: 0/2
+  text:
+    - Tap to produce ☀.
+    - "No man is an island, entire of itself; every man is a piece of the continent, a part of the main. If a clod be washed away by the sea, Europe is the less, as well as if a promontory were, as well as if a manor of thy friend’s or of thine own were: any man’s death diminishes me, because I am involved in mankind, and therefore never send to know for whom the bells tolls; it tolls for thee. -John Donne"
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right followd by a dash and the combat.
+    - The background of the card should be white.
+    - The image should be of Baruch Spinoza, depicted as a 17th-century philosopher in traditional attire, seated at a desk with philosophical texts and a quill.
+    - The image and card in general should look hand painted in the style of the English painter Joseph Mallord William Turner.  Use the example for guidance.

@@ -1,0 +1,19 @@
+card:
+  name: Human Sacrifice
+  type: Miracle
+  cost: ⚔
+  text:
+    - Destroy a disciple you control. Destroy target creature and produce ⚔⚔.
+    - The gods demand a heavy price for favor. -Ancient Temple Inscription
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be red and black.
+    - The image should be of a stark stepped obsidian pyramid silhouetted against a blood-red eclipse with crimson smoke rising from the summit altar.
+    - The image and card in general should be in the style of the comic Sin City. Use the reference card as a guide.

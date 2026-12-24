@@ -1,0 +1,21 @@
+card:
+  name: Jim Jones
+  type: Disciple
+  cost: ⚔⚔
+  combat: 1/2
+  text:
+    - Tap to produce ⚔.
+    - Tap and destroy a disciple you control to force target opponent to destroy a disciple they control.
+    - Those who do not remember the past are condemned to repeat it. -Jim Jones (quoting George Santayana)
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right followed by a dash and the combat.
+    - The background of the card should be red and black.
+    - The image should be of Jim Jones in dark wraparound sunglasses behind a shadowed jungle pavilion podium beside a gleaming vat overflowing with bright crimson punch.
+    - The image and card in general should be in the style of the comic Sin City. Use the reference card as a guide.

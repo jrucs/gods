@@ -1,0 +1,21 @@
+card:
+  name: Grigori Rasputin
+  type: Disciple
+  cost: ⚔⚔
+  combat: 2/2
+  text:
+    - Tap to produce ⚔.
+    - The first time Grigori Rasputin would be destroyed each turn, tap him instead.
+    - If I die or you desert me, in six months you will lose your son and your throne. -Grigori Rasputin
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right followed by a dash and the combat.
+    - The background of the card should be red and black.
+    - The image should be of Grigori Rasputin with wild dark beard and piercing glowing crimson eyes looming out of stark snowy St. Petersburg shadows in a black cassock.
+    - The image and card in general should be in the style of the comic Sin City. Use the reference card as a guide.

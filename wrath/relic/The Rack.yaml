@@ -1,0 +1,19 @@
+card:
+  name: The Rack
+  type: Relic
+  cost: ⚔⚔1
+  text:
+    - Tap and ⚔ to put a -1/-1 counter on target disciple.
+    - Pain is a remarkably persuasive theologian. -Inquisitor's Journal
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be red and black.
+    - The image should be of a stark timber-and-iron stretching rack cast in harsh high-contrast shadows inside a vaulted stone cellar lit by a single crimson brazier.
+    - The image and card in general should be in the style of the comic Sin City. Use the reference card as a guide.

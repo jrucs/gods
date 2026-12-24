@@ -1,0 +1,19 @@
+card:
+  name: Smite
+  type: Miracle
+  cost: ☀☀☀
+  text:
+    - Destroy target creature that dealt damage this turn.
+    - Vengeance is mine; I will repay, saith the Lord. -Romans 12:19
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be white.
+    - The image should be of a single blazing shaft of white-gold lightning descending from luminous storm clouds onto a dark rocky peak.
+    - The image and card in general should look hand painted in the style of the English painter Joseph Mallord William Turner. Use the example for guidance.

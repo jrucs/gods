@@ -1,0 +1,21 @@
+card:
+  name: David Koresh
+  type: Disciple
+  cost: ⚔⚔
+  combat: 2/2
+  text:
+    - Tap to produce ⚔.
+    - When David Koresh is destroyed, deal 2 damage to every creature.
+    - If the Bible is true, then I'm Christ. -David Koresh
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right followed by a dash and the combat.
+    - The background of the card should be red and black.
+    - The image should be of David Koresh in aviator glasses holding an electric guitar and a rifle in front of a stark wooden compound engulfed in crimson flames and black smoke.
+    - The image and card in general should be in the style of the comic Sin City. Use the reference card as a guide.

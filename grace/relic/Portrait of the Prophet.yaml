@@ -1,0 +1,19 @@
+card:
+  name: Portrait of the Prophet
+  type: Relic
+  cost: ☀☀1
+  text:
+    - All Wrath disciples must attack during their owner's turn. Any that cannot are destroyed at the end of combat.
+    - People have been murdered over cartoons. End of moral analysis. -Sam Harris
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be white.
+    - The image should be of an ornate gilded frame hanging on a sunlit gallery wall holding a blank luminous white canvas illuminated by dramatic golden light.
+    - The image and card in general should look hand painted in the style of the English painter Joseph Mallord William Turner. Use the example for guidance.

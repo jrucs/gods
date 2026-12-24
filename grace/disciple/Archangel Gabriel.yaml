@@ -1,0 +1,21 @@
+card:
+  name: Archangel Gabriel
+  type: Disciple
+  cost: ☀☀3
+  combat: 4/4
+  text:
+    - Tap to produce ☀.
+    - Flying. When Archangel Gabriel enters play, return target Miracle from your discard pile to your hand.
+    - I am Gabriel, who stands in the presence of God; and I was sent to speak to you and bring you this good news. -Luke 1:19
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right followed by a dash and the combat.
+    - The background of the card should be white.
+    - The image should be of Archangel Gabriel descending through shafts of golden light holding a white lily and a glowing scroll.
+    - The image and card in general should look hand painted in the style of the English painter Joseph Mallord William Turner. Use the example for guidance.

@@ -1,0 +1,19 @@
+card:
+  name: Kiddie Pool Baptism
+  type: Miracle
+  cost: ☀☀1
+  text:
+    - Create two 0/1 Grace Convert disciple tokens that tap to produce ☀.
+    - Where two or three are gathered in a backyard plastic pool, there am I. -Suburban Gospel
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be white.
+    - The image should be of a joyous congregation gathered around an inflatable blue kiddie pool on a sunlit suburban lawn bathed in dramatic golden light.
+    - The image and card in general should look hand painted in the style of the English painter Joseph Mallord William Turner. Use the example for guidance.

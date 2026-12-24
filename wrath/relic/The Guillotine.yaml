@@ -1,0 +1,19 @@
+card:
+  name: The Guillotine
+  type: Relic
+  cost: ⚔⚔2
+  text:
+    - Tap and ⚔⚔ to destroy target creature with defense 2 or less.
+    - A swift and egalitarian end for kings and clergy alike. -Revolutionary Gazette, 1793
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be red and black.
+    - The image should be of a towering stark black guillotine silhouetted against a blood-red moon in a rain-swept square, its angled steel blade gleaming white.
+    - The image and card in general should be in the style of the comic Sin City. Use the reference card as a guide.

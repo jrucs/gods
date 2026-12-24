@@ -1,0 +1,19 @@
+card:
+  name: Shroud of Turin
+  type: Relic
+  cost: ☀☀1
+  text:
+    - Equipped disciple gains +0/+3. If it would be destroyed, return it to your hand instead and destroy Shroud of Turin.
+    - Whether relic or medieval masterpiece, millions still see a face in the linen. -Art Historian's Note
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be white.
+    - The image should be of an ancient woven linen cloth gently billowing in a shaft of warm golden cathedral light with a faint serene silhouette visible in the weave.
+    - The image and card in general should look hand painted in the style of the English painter Joseph Mallord William Turner. Use the example for guidance.

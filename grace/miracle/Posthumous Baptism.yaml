@@ -1,0 +1,19 @@
+card:
+  name: Posthumous Baptism
+  type: Miracle
+  cost: ☀☀2
+  text:
+    - Return target disciple from an opponent's discard pile to play under your control.
+    - You won't convert on your deathbed? No problem! We'll just baptize you when you're dead anyway! -Mormons, Probably
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be white.
+    - The image should be of an ornate white marble baptismal font resting on twelve sculpted oxen in a luminous golden hall filled with gentle mist.
+    - The image and card in general should look hand painted in the style of the English painter Joseph Mallord William Turner. Use the example for guidance.

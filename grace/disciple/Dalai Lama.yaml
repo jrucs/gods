@@ -1,0 +1,21 @@
+card:
+  name: Dalai Lama
+  type: Disciple
+  cost: ☀☀1
+  combat: 0/4
+  text:
+    - Tap to produce ☀.
+    - Opponents' creatures cannot attack you unless their controller pays 1 for each attacking creature.
+    - My religion is very simple. My religion is kindness. -Dalai Lama
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right followed by a dash and the combat.
+    - The background of the card should be white.
+    - The image should be of the Dalai Lama in saffron and maroon robes smiling serenely against snow-capped Himalayan peaks glowing in golden sunrise mist.
+    - The image and card in general should look hand painted in the style of the English painter Joseph Mallord William Turner. Use the example for guidance.

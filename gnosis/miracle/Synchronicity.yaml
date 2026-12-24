@@ -1,0 +1,19 @@
+card:
+  name: Synchronicity
+  type: Miracle
+  cost: ✦✦1
+  text:
+    - Look at the top 4 cards of your deck. Put two into your hand and two on the bottom of your deck.
+    - Synchronicity is an ever present reality for those who have eyes to see. -Carl Jung
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right.
+    - The background of the card should be blue and green.
+    - The image should be of a shimmering iridescent scarab beetle landing on a sunlit windowpane while giant celestial clockwork gears align in a psychedelic sky.
+    - The image and card in general should be in the style of Grateful Dead album covers, with vibrant colors and a whimsical, psychedelic feel. Use the reference card as a guide.

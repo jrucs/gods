@@ -1,0 +1,20 @@
+card:
+  name: Osho
+  type: Disciple
+  cost: 0
+  combat: 1/1
+  text:
+    - Tap to produce ⚔.
+    - Democracy is government by the people, of the people, for the people—but the people are retarded. -Osho
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right followed by a dash and the combat.
+    - The background of the card should be red and black.
+    - The image should be of Bhagwan Shree Rajneesh Osho with a long white beard and knit cap waving serenely from the crimson-lit window of a sleek black Rolls-Royce in the Oregon desert.
+    - The image and card in general should be in the style of the comic Sin City. Use the reference card as a guide.
