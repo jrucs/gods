@@ -1,0 +1,20 @@
+card:
+  name: Isaac Asimov
+  type: Creature
+  cost: 4
+  combat: 2/3
+  text:
+    - Tap and 2 to counter target Miracle.
+    - Violence is the last refuge of the incompetent. -Isaac Asimov
+  prompt:
+    - Use a 9:16 aspect ratio for the output image
+    - The card should have a slate-gray and silver-trimmed border.
+    - The card should fill the remainder of the space.
+    - There should be a space for an image.
+    - There should be a box for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.
+    - The type goes in the bottom right followed by a dash and the combat.
+    - The background of the card should be cool neutral slate-gray and aged silver-ivory.
+    - The image should be of Isaac Asimov with thick-rimmed glasses and his iconic muttonchops seated at a desk with a typewriter, books, and a sleek retro-futuristic clockwork robot silhouette behind him.
+    - The image and card in general should be in a classic neutral literary engraving and ink-wash illustration style with muted slate, charcoal, silver, and warm ivory tones.

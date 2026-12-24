@@ -8,13 +8,13 @@ card:
     - What is freedom of expression? Without the freedom to offend, it ceases to exist. -Salman Rushdie
   prompt:
     - Use a 9:16 aspect ratio for the output image
-    - The card should have a black border.
+    - The card should have a slate-gray and silver-trimmed border.
     - The card should fill the remainder of the space.
     - There should be a space for an image.
     - There should be a box for text.
     - The name goes in the upper left.
     - The cost goes in the lower left.
     - The type goes in the bottom right followed by a dash and the combat.
-    - The background of the card should be red and black.
-    - The image should be of Salman Rushdie standing calmly in a rain-slicked noir alley holding an open book whose pages glow bright crimson against surrounding shadows.
-    - The image and card in general should be in the style of the comic Sin City. Use the reference card as a guide.
+    - The background of the card should be cool neutral slate-gray and aged silver-ivory.
+    - The image should be of Salman Rushdie in a dark suit standing calmly in a quiet study holding an open hardcover book as pages flutter in a soft breeze.
+    - The image and card in general should be in a classic neutral literary engraving and ink-wash illustration style with muted slate, charcoal, silver, and warm ivory tones.

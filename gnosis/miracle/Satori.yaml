@@ -1,10 +1,10 @@
 card:
-  name: What Does God Need With a Starship?
+  name: Satori
   type: Miracle
   cost: ✦✦✦
   text:
     - Destroy target Incarnation or Belief. Draw a card.
-    - Excuse me... what does God need with a starship? -Captain James T. Kirk
+    - Before enlightenment, chop wood, carry water. After enlightenment, chop wood, carry water. -Zen Proverb
   prompt:
     - Use a 9:16 aspect ratio for the output image
     - The card should have a black border.
@@ -15,5 +15,5 @@ card:
     - The cost goes in the lower left.
     - The type goes in the bottom right.
     - The background of the card should be blue and green.
-    - The image should be of a glowing bearded cosmic face emerging from psychedelic nebula clouds as a sleek silver starship zooms skeptically past it.
+    - The image should be of a sudden flash of radiant rainbow lightning illuminating a quiet Zen mountain garden, shattering floating stone idols into blooming lotus petals and starlight.
     - The image and card in general should be in the style of Grateful Dead album covers, with vibrant colors and a whimsical, psychedelic feel. Use the reference card as a guide.
